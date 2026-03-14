@@ -1,0 +1,60 @@
+.week {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    background: var(--bg);
+    margin-top: 92px;
+    gap: 20px;
+    padding: 20px;
+    box-shadow: 2px 5px 25px #B4B4B440;
+
+    &__item {
+        background: #4793FF33;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        border-radius: 10px;
+        padding: 10px;
+
+        &_day {
+            font-family: "Montserrat", sans-serif;
+            font-weight: 500;
+            font-size: 18px;
+            color: var(--color);
+        }
+
+        &_date {
+            font-family: "Montserrat", sans-serif;
+            font-weight: 400;
+            font-size: 14px;
+            color: #939CB0;
+
+        }
+
+        &_img {
+            width: 40px;
+            height: 40px;
+        }
+
+        &_tempMax {
+            font-family: "Montserrat", sans-serif;
+            font-weight: 500;
+            font-size: 18px;
+            color: var(--color);
+        }
+
+        &_tempMin {
+            font-family: "Montserrat", sans-serif;
+            font-weight: 400;
+            font-size: 13px;
+            color:#939CB0;
+        }
+
+        &_desc {
+            font-family: "Montserrat", sans-serif;
+            font-weight: 400;
+            font-size: 13px;
+            color:#939CB0;
+            text-transform: capitalize;
+        }
+    }
+}
